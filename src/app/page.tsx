@@ -14,7 +14,7 @@ export default function Home() {
       setTimeout(() => {
         setIndex((i) => (i + 1) % WORDS.length);
         setVisible(true);
-      }, 400);
+      }, 300);
     };
 
     const interval = setInterval(cycle, 900);
@@ -22,13 +22,13 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="flex flex-1 flex-col items-center justify-center min-h-screen select-none">
-      <div className="relative h-32 flex items-center justify-center">
+    <main className="flex flex-col items-center justify-center min-h-screen bg-white select-none">
+      <div className="h-28 flex items-center justify-center">
         <span
-          className="text-6xl md:text-8xl font-bold tracking-tight text-white transition-all duration-300"
+          className="text-7xl md:text-9xl font-black tracking-tighter text-black transition-all duration-300 ease-out"
           style={{
             opacity: visible ? 1 : 0,
-            transform: visible ? "translateY(0)" : "translateY(30px)",
+            transform: visible ? "translateY(0px)" : "translateY(20px)",
           }}
         >
           {WORDS[index]}
